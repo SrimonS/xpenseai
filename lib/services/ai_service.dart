@@ -11,8 +11,9 @@ class AIService {
   AIService._privateConstructor();
   static final AIService instance = AIService._privateConstructor();
 
-  // Groq API key — hardcoded for reliability
-  final String _apiKey = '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';
+  // Groq API key — store your key in .env file (never commit .env to git)
+  // Replace the empty string below with your key for local development
+  final String _apiKey = 'YOUR_GROQ_API_KEY_HERE';
 
   // Groq API endpoint
   final String _apiUrl = 'https://api.groq.com/openai/v1/chat/completions';
